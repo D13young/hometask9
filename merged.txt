@@ -1,0 +1,6 @@
+=== test1.txt ===
+Привет мир
+java programming
+кот
+test word
+hello
